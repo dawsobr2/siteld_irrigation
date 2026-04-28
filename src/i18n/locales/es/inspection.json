@@ -1,0 +1,70 @@
+{
+  "selector": {
+    "title": "Iniciar Inspecci\u00f3n",
+    "subtitle": "Seleccione una propiedad para comenzar un nuevo reporte de inspecci\u00f3n",
+    "noProperties": "No Hay Propiedades Disponibles",
+    "contactAdmin": "Contacte a su administrador para configurar propiedades",
+    "loadingProperties": "Cargando propiedades...",
+    "propertyLabel": "Propiedad",
+    "selectProperty": "Seleccione una propiedad...",
+    "searchPlaceholder": "Buscar propiedades...",
+    "clearSearch": "Borrar b\u00fasqueda",
+    "noResults": "Ninguna propiedad coincide con su b\u00fasqueda",
+    "address": "Direcci\u00f3n",
+    "nearby": "Cercano",
+    "nearbyFound": "{{name}} est\u00e1 a {{distance}} mi — mostrado primero",
+    "nearbyMultiple": "{{count}} propiedades cercanas (la m\u00e1s cercana a {{distance}} mi) — mostradas primero",
+    "nearestTooFar": "La propiedad m\u00e1s cercana es {{name}} ({{distance}} mi)",
+    "locationActive": "Ubicaci\u00f3n detectada — sin propiedades cercanas con GPS",
+    "locationUnavailable": "Ubicaci\u00f3n no disponible",
+    "startButton": "Iniciar Inspecci\u00f3n"
+  },
+  "report": {
+    "viewReport": "Ver Reporte",
+    "editReport": "Editar Reporte",
+    "deleteReport": "Eliminar Reporte",
+    "saveDraft": "Guardar Progreso",
+    "submitReport": "Enviar Reporte",
+    "reportDetails": "Detalles del Reporte",
+    "createdAt": "Creado",
+    "updatedAt": "\u00daltima Actualizaci\u00f3n",
+    "technicians": "T\u00e9cnicos",
+    "property": "Propiedad",
+    "month": "Mes",
+    "draft": "Borrador",
+    "submitted": "Enviado"
+  },
+  "viewer": {
+    "issuesOnly": "Solo Problemas",
+    "showAll": "Mostrar Todo",
+    "collapse": "Contraer zonas",
+    "expand": "Expandir zonas",
+    "zones": "zonas",
+    "issue": "problema",
+    "issues": "problemas",
+    "noIssues": "Sin problemas en este controlador",
+    "exportExcel": "Exportar a Excel",
+    "printReport": "Imprimir Reporte"
+  },
+  "review": {
+    "approveTitle": "Aprobar Reporte",
+    "approveMessage": "\u00bfEst\u00e1 seguro de que desea aprobar este reporte de inspecci\u00f3n? Una vez aprobado, estar\u00e1 disponible para descarga por los gerentes de cuenta.",
+    "emailAccountManager": "Enviar reporte por correo al gerente de cuenta",
+    "approve": "Aprobar",
+    "approving": "Aprobando...",
+    "sendingEmail": "Enviando reporte por correo..."
+  },
+  "form": {
+    "addZone": "Agregar Zona",
+    "deleteZone": "Eliminar Zona",
+    "editZone": "Editar Zona",
+    "addProgram": "Agregar Programa",
+    "addController": "Agregar Controlador",
+    "deleteController": "Eliminar Controlador",
+    "controllerNumber": "N\u00famero de Controlador",
+    "notes": "Notas",
+    "addNotes": "Agregar notas...",
+    "descriptionRequired": "La descripci\u00f3n es obligatoria",
+    "locationRequired": "La ubicaci\u00f3n es obligatoria"
+  }
+}

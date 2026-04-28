@@ -1,0 +1,70 @@
+{
+  "selector": {
+    "title": "Start Inspection",
+    "subtitle": "Select a property to begin a new inspection report",
+    "noProperties": "No Properties Available",
+    "contactAdmin": "Contact your administrator to set up properties",
+    "loadingProperties": "Loading properties...",
+    "propertyLabel": "Property",
+    "selectProperty": "Select a property...",
+    "searchPlaceholder": "Search properties...",
+    "clearSearch": "Clear search",
+    "noResults": "No properties match your search",
+    "address": "Address",
+    "nearby": "Nearby",
+    "nearbyFound": "{{name}} is {{distance}} mi away — shown first",
+    "nearbyMultiple": "{{count}} nearby properties found (closest {{distance}} mi) — shown first",
+    "nearestTooFar": "Nearest property is {{name}} ({{distance}} mi away)",
+    "locationActive": "Location detected — no nearby properties with GPS",
+    "locationUnavailable": "Location unavailable",
+    "startButton": "Start Inspection"
+  },
+  "report": {
+    "viewReport": "View Report",
+    "editReport": "Edit Report",
+    "deleteReport": "Delete Report",
+    "saveDraft": "Save Progress",
+    "submitReport": "Submit Report",
+    "reportDetails": "Report Details",
+    "createdAt": "Created",
+    "updatedAt": "Last Updated",
+    "technicians": "Technicians",
+    "property": "Property",
+    "month": "Month",
+    "draft": "Draft",
+    "submitted": "Submitted"
+  },
+  "viewer": {
+    "issuesOnly": "Issues Only",
+    "showAll": "Show All",
+    "collapse": "Collapse zones",
+    "expand": "Expand zones",
+    "zones": "zones",
+    "issue": "issue",
+    "issues": "issues",
+    "noIssues": "No issues in this controller",
+    "exportExcel": "Export to Excel",
+    "printReport": "Print Report"
+  },
+  "review": {
+    "approveTitle": "Approve Report",
+    "approveMessage": "Are you sure you want to approve this inspection report? Once approved, it will be available for download by account managers.",
+    "emailAccountManager": "Email report to account manager",
+    "approve": "Approve",
+    "approving": "Approving...",
+    "sendingEmail": "Sending report email..."
+  },
+  "form": {
+    "addZone": "Add Zone",
+    "deleteZone": "Delete Zone",
+    "editZone": "Edit Zone",
+    "addProgram": "Add Program",
+    "addController": "Add Controller",
+    "deleteController": "Delete Controller",
+    "controllerNumber": "Controller Number",
+    "notes": "Notes",
+    "addNotes": "Add notes...",
+    "descriptionRequired": "Description is required",
+    "locationRequired": "Location is required"
+  }
+}
